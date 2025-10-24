@@ -32,6 +32,15 @@ SizedBox(width: 10),
 Icon(Icons. person)
 ],
 ),
+body: Container(
+  alignment: Alignment.center,
+  margin: EdgeInsets.fromLTRB(10, 20, 5, 5),
+  decoration: BoxDecoration(
+    color: Colors.amber,
+    borderRadius: BorderRadius.circular(10.0)
+  ),
+  child: Text("ini masih latihan"),
+)
 );
 }
 }
