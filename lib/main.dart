@@ -29,61 +29,83 @@ class MyHome extends StatelessWidget {
         actions: const [
           Icon(Icons.person),
           SizedBox(width: 10),
-          Icon(Icons.settings), // diganti biar nggak dobel person
+          Icon(Icons.settings),
         ],
       ),
-      body: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Container(
-            width: 100,
-            height: 100,
-            margin: const EdgeInsets.only(top: 10, left: 20),
-            padding: const EdgeInsets.all(20),
-            alignment: Alignment.center,
-            decoration: BoxDecoration(
-              gradient: const LinearGradient(
-                begin: Alignment.topRight,
-                end: Alignment.bottomLeft,
-                colors: [Colors.blue, Colors.amberAccent],
+      body: Center(
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            // kolom 1 (natural)
+            Container(
+              width: 200,
+              height: 100,
+              alignment: Alignment.center,
+              decoration: BoxDecoration(
+                gradient: const LinearGradient(
+                  begin: Alignment.topRight,
+                  end: Alignment.bottomLeft,
+                  colors: [Colors.blue, Colors.amberAccent],
+                ),
+                borderRadius: BorderRadius.circular(10.0),
               ),
-              borderRadius: BorderRadius.circular(10.0),
-            ),
-            child: const Text("Ini masih latihan"),
-          ),
-          Container(
-            width: 100,
-            height: 100,
-            margin: const EdgeInsets.only(top: 10, left: 20),
-            padding: const EdgeInsets.all(20),
-            alignment: Alignment.center,
-            decoration: BoxDecoration(
-              gradient: const LinearGradient(
-                begin: Alignment.topRight,
-                end: Alignment.bottomLeft,
-                colors: [Colors.blue, Colors.amberAccent],
+              child: const Text(
+                "Ini kolom 1",
+                style: TextStyle(fontWeight: FontWeight.bold),
               ),
-              borderRadius: BorderRadius.circular(10.0),
             ),
-            child: const Text("Mencoba Kolom ke 2"),
-          ),
-          Container(
-            width: 100,
-            height: 100,
-            margin: const EdgeInsets.only(top: 10, left: 20),
-            padding: const EdgeInsets.all(20),
-            alignment: Alignment.center,
-            decoration: BoxDecoration(
-              gradient: const LinearGradient(
-                begin: Alignment.topRight,
-                end: Alignment.bottomLeft,
-                colors: [Colors.blue, Colors.amberAccent],
+
+            const SizedBox(height: 20), // jarak antar kolom
+
+            // kolom 2 (ada border)
+            Container(
+              width: 200,
+              height: 100,
+              alignment: Alignment.center,
+              decoration: BoxDecoration(
+                border: Border.all(
+                  color: Colors.black,
+                  width: 3,
+                ),
+                gradient: const LinearGradient(
+                  begin: Alignment.topRight,
+                  end: Alignment.bottomLeft,
+                  colors: [Colors.blue, Colors.amberAccent],
+                ),
+                borderRadius: BorderRadius.circular(10.0),
               ),
-              borderRadius: BorderRadius.circular(10.0),
+              child: const Text(
+                "Mencoba Kolom ke 2",
+                style: TextStyle(fontWeight: FontWeight.bold),
+              ),
             ),
-            child: const Text("memcoba kolom ke 3"),
-          ),
-        ],
+
+            const SizedBox(height: 20), // jarak antar kolom
+
+            // kolom 3 (miring)
+            Transform.rotate(
+              angle: 0.15,
+              child: Container(
+                width: 200,
+                height: 100,
+                alignment: Alignment.center,
+                decoration: BoxDecoration(
+                  gradient: const LinearGradient(
+                    colors: [Colors.purpleAccent, Colors.blue],
+                  ),
+                  borderRadius: BorderRadius.circular(15),
+                ),
+                child: const Text(
+                  "Kolom 3 miring",
+                  style: TextStyle(
+                    color: Colors.black87,
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
+              ),
+            ),
+          ],
+        ),
       ),
     );
   }
