@@ -51,6 +51,38 @@ class MyHome extends StatelessWidget {
             ),
             child: const Text("Ini masih latihan"),
           ),
+          Container(
+            width: 100,
+            height: 100,
+            margin: const EdgeInsets.only(top: 10, left: 20),
+            padding: const EdgeInsets.all(20),
+            alignment: Alignment.center,
+            decoration: BoxDecoration(
+              gradient: const LinearGradient(
+                begin: Alignment.topRight,
+                end: Alignment.bottomLeft,
+                colors: [Colors.blue, Colors.amberAccent],
+              ),
+              borderRadius: BorderRadius.circular(10.0),
+            ),
+            child: const Text("Mencoba Kolom ke 2"),
+          ),
+          Container(
+            width: 100,
+            height: 100,
+            margin: const EdgeInsets.only(top: 10, left: 20),
+            padding: const EdgeInsets.all(20),
+            alignment: Alignment.center,
+            decoration: BoxDecoration(
+              gradient: const LinearGradient(
+                begin: Alignment.topRight,
+                end: Alignment.bottomLeft,
+                colors: [Colors.blue, Colors.amberAccent],
+              ),
+              borderRadius: BorderRadius.circular(10.0),
+            ),
+            child: const Text("memcoba kolom ke 3"),
+          ),
         ],
       ),
     );
